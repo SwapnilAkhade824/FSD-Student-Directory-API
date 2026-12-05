@@ -1,0 +1,20 @@
+{
+  "name": "student-directory-api",
+  "version": "1.0.0",
+  "description": "Production-ready Student Directory REST API built with Node.js, Express.js, and Mongoose (MongoDB)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node tests/api.test.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mongoose": "^8.13.2"
+  },
+  "devDependencies": {
+    "mongodb-memory-server": "^10.1.4"
+  }
+}
